@@ -19,6 +19,7 @@
 | | Project | What it is |
 |---|---|---|
 | ❄️ | **[Frost](https://github.com/GhostfazeRel/frost)** | Lightweight, good-looking file manager for Windows (C# / WPF, .NET 10) with tabs, previews and a Liquid Glass UI. [Download](https://github.com/GhostfazeRel/frost/releases/latest) |
+| 🌬️ | **[AeroSandbox](https://github.com/GhostfazeRel/aero-sandbox)** | A 2D wind tunnel you can draw in: sketch wings, planes or cars and watch the air flow around them live, with lift and drag (C# / Avalonia). [Download for Linux](https://github.com/GhostfazeRel/aero-sandbox/releases/latest) |
 | 🤖 | **[AI Empire](https://github.com/GhostfazeRel/ai-empire)** | Run your own AI company: train models, ship releases, hire staff and beat the competition. A browser game in one HTML file. |
 
 ## 📊 Stats
