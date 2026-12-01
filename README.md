@@ -1,6 +1,6 @@
 <h1 align="center">Hey, I'm Ghostfaze</h1>
 <p align="center">
-  Vibe coder ✨ building stuff with <b>Claude Opus 5.5</b> · Arma Reforger modder · Arch Linux (niri) user
+  Building stuff with <b>Claude Opus 5.5</b> · Arma Reforger modder · Arch Linux (niri) user
 </p>
 
 <p align="center">
