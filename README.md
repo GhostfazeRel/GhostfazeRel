@@ -1,9 +1,10 @@
-<h1 align="center">Hey, I'm ghostfaze 👋</h1>
+<h1 align="center">Hey, I'm Ghostfaze</h1>
 <p align="center">
   Vibe coder ✨ building stuff with <b>Claude Opus 5.5</b> · Arma Reforger modder · Arch Linux (niri) user
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET">
   <img src="https://img.shields.io/badge/JavaScript-1e1e2e?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
