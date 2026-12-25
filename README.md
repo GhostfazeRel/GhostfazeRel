@@ -20,7 +20,7 @@ I make desktop apps, game tools and mods: a server control panel, a file manager
   - "Frost: file manager for Windows and Linux"
 
 🤖 building_with:
-  - "Claude Opus 5.5"
+  - "Claude 5.6"
 
 💬 ask_me_about:
   - "Arma Reforger mods & servers"
